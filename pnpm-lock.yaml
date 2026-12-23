@@ -16,11 +16,11 @@ importers:
         version: 1.9.11
     devDependencies:
       vite:
-        specifier: ^6.4.3
-        version: 6.4.3
+        specifier: ^6.4.6
+        version: 6.4.6
       vite-plugin-solid:
         specifier: ^2.11.10
-        version: 2.11.10(solid-js@1.9.11)(vite@6.4.3)
+        version: 2.11.10(solid-js@1.9.11)(vite@6.4.6)
 
 packages:
 
@@ -637,8 +637,8 @@ packages:
       '@testing-library/jest-dom':
         optional: true
 
-  vite@6.4.3:
-    resolution: {integrity: sha512-NTKlcQjlAK7MlQoyb6LgaqHc8sso/pVyUJYWMws3jg21uTJw/LddqIFPcPqP6PzpgbIcZyKI85sFE4HBrQDA8A==}
+  vite@6.4.6:
+    resolution: {integrity: sha512-RtsraAwEG68idOA6iUOoIpOlcSKROnf815aIq9qHTSrDNpLoBrBa12suyfcEd8qn0xwOVQI1Yhm1GbmTjF600A==}
     engines: {node: ^18.0.0 || ^20.0.0 || >=22.0.0}
     hasBin: true
     peerDependencies:
@@ -1209,7 +1209,7 @@ snapshots:
       escalade: 3.2.0
       picocolors: 1.1.1
 
-  vite-plugin-solid@2.11.10(solid-js@1.9.11)(vite@6.4.3):
+  vite-plugin-solid@2.11.10(solid-js@1.9.11)(vite@6.4.6):
     dependencies:
       '@babel/core': 7.29.0
       '@types/babel__core': 7.20.5
@@ -1217,12 +1217,12 @@ snapshots:
       merge-anything: 5.1.7
       solid-js: 1.9.11
       solid-refresh: 0.6.3(solid-js@1.9.11)
-      vite: 6.4.3
-      vitefu: 1.1.1(vite@6.4.3)
+      vite: 6.4.6
+      vitefu: 1.1.1(vite@6.4.6)
     transitivePeerDependencies:
       - supports-color
 
-  vite@6.4.3:
+  vite@6.4.6:
     dependencies:
       esbuild: 0.25.12
       fdir: 6.5.0(picomatch@4.0.4)
@@ -1233,8 +1233,8 @@ snapshots:
     optionalDependencies:
       fsevents: 2.3.3
 
-  vitefu@1.1.1(vite@6.4.3):
+  vitefu@1.1.1(vite@6.4.6):
     optionalDependencies:
-      vite: 6.4.3
+      vite: 6.4.6
 
   yallist@3.1.1: {}
